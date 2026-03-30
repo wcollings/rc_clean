@@ -1,0 +1,607 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/mnt/c/Users/usr/Documents/python_playground/recursive_conv/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+$(ODIR)/%.o	makefile	/^$(ODIR)\/%.o: src\/%.c $(DEPS)$/;"	t
+*	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::* {z1 z2} {$/;"	p	namespace:::math::complexnumbers
++	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::+ {z1 z2} {$/;"	p	namespace:::math::complexnumbers
+-	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::- {z1 {z2 {}}} {$/;"	p	namespace:::math::complexnumbers
+.phony	makefile	/^.phony: clean$/;"	t
+/	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::\/ {z1 z2} {$/;"	p	namespace:::math::complexnumbers
+0	.vscode/launch.json	/^                {$/;"	o	array:configurations.0.setupCommands
+0	.vscode/launch.json	/^                {$/;"	o	array:configurations.2.setupCommands
+0	.vscode/launch.json	/^                {$/;"	o	array:configurations.3.setupCommands
+0	.vscode/launch.json	/^        {$/;"	o	array:configurations
+0	.vscode/settings.json	/^        {$/;"	o	array:makefile.launchConfigurations
+0	.vscode/tasks.json	/^                "$gcc"$/;"	s	array:tasks.0.problemMatcher
+0	.vscode/tasks.json	/^        {$/;"	o	array:tasks
+0	compile_commands.json	/^  {$/;"	o
+1	.vscode/launch.json	/^                {$/;"	o	array:configurations.0.setupCommands
+1	.vscode/launch.json	/^                {$/;"	o	array:configurations.2.setupCommands
+1	.vscode/launch.json	/^                {$/;"	o	array:configurations.3.setupCommands
+1	.vscode/launch.json	/^        {$/;"	o	array:configurations
+1	compile_commands.json	/^  {$/;"	o
+2	.vscode/launch.json	/^        {$/;"	o	array:configurations
+2	compile_commands.json	/^  {$/;"	o
+3	.vscode/launch.json	/^        {$/;"	o	array:configurations
+3	compile_commands.json	/^  {$/;"	o
+4	compile_commands.json	/^  {$/;"	o
+5	compile_commands.json	/^  {$/;"	o
+6	compile_commands.json	/^  {$/;"	o
+7	compile_commands.json	/^  {$/;"	o
+::math::complexnumbers	tcl/qcomplex.tcl	/^namespace eval ::math::complexnumbers {$/;"	n
+ACCEPT	include/saber.h	/^enum call_tp { INIT,STEP,ACCEPT,START,END };$/;"	e	enum:call_tp
+ADDAPI	include/saber.h	/^  #define ADDAPI /;"	d
+ADDCALL	include/saber.h	/^#define ADDCALL /;"	d
+ADMITTANCE	include/sara.h	/^enum part_tp { INDUCTANCE, ADMITTANCE};$/;"	e	enum:part_tp
+CFLAGS	makefile	/^CFLAGS=-I$(IDIR) -fno-stack-protector -g$/;"	m
+C_Cpp.default.compilerPath	.vscode/settings.json	/^    "C_Cpp.default.compilerPath": "C:\\\\msys64\\\\mingw64\\\\bin\\\\gcc.exe",$/;"	s
+DEPS	makefile	/^DEPS=$(patsubst %,$(IDIR)\/%,$(_DEPS))$/;"	m
+DIFF	src/deriv.c	/^#define DIFF(/;"	d	file:
+END	include/saber.h	/^enum call_tp { INIT,STEP,ACCEPT,START,END };$/;"	e	enum:call_tp
+GreatestCommonDivisor	src/linear.c	/^prec_t GreatestCommonDivisor (prec_t a, prec_t b) {$/;"	f	typeref:typename:prec_t
+IDIR	makefile	/^IDIR=include$/;"	m
+IND	src/saber.c	/^void IND($/;"	f	typeref:typename:void
+INDUCTANCE	include/sara.h	/^enum part_tp { INDUCTANCE, ADMITTANCE};$/;"	e	enum:part_tp
+INIT	include/saber.h	/^enum call_tp { INIT,STEP,ACCEPT,START,END };$/;"	e	enum:call_tp
+JOB	src/saber.c	/^#define JOB /;"	d	file:
+Kstart	src/saber.c	/^#define Kstart /;"	d	file:
+L	main.c	/^prec_c_t L(prec_t f) {$/;"	f	typeref:typename:prec_c_t
+L	py/ddiff.py	/^def L(f):$/;"	f
+L	py/main.py	/^def L(f,f0=0):$/;"	f
+L	py/pade.py	/^def L(f):$/;"	f
+L1	py/main.py	/^	L1 = lambda x:L(x,start)$/;"	f
+LIBS	makefile	/^LIBS=-lm$/;"	m
+LowestCommonMultiple	src/linear.c	/^prec_t LowestCommonMultiple (prec_t a, prec_t b) {$/;"	f	typeref:typename:prec_t
+MIMode	.vscode/launch.json	/^            "MIMode": "gdb",$/;"	s	object:configurations.0
+MIMode	.vscode/launch.json	/^            "MIMode": "gdb",$/;"	s	object:configurations.2
+MIMode	.vscode/launch.json	/^            "MIMode": "gdb",$/;"	s	object:configurations.3
+MIN	src/sara.c	/^#define MIN(/;"	d	file:
+MODE	src/saber.c	/^#define MODE /;"	d	file:
+NAME_IDX	src/saber.c	/^#define NAME_IDX /;"	d	file:
+OBJ	makefile	/^OBJ=$(patsubst %,$(ODIR)\/%,$(_OBJ))$/;"	m
+ODIR	makefile	/^ODIR=obj$/;"	m
+PRNT_SPEC	include/central.h	/^#define PRNT_SPEC /;"	d
+Pade	py/pade.py	/^class Pade:$/;"	c
+Pade_t	include/pade.h	/^struct Pade_t {$/;"	s
+Phi	py/sara.py	/^def Phi(si,delta_n):$/;"	f
+Phi	src/sara.c	/^prec_c_t Phi(prec_c_t i, prec_c_t n) {$/;"	f	typeref:typename:prec_c_t
+Poly	py/poly.py	/^class Poly:$/;"	c
+Polynomial_t	include/poly.h	/^struct Polynomial_t {$/;"	s
+Recursive Convolution initialization and estimation	README.md	/^# Recursive Convolution initialization and estimation$/;"	c
+Roots	include/poly.h	/^enum values_type_sel { Roots, Vals};$/;"	e	enum:values_type_sel
+SARA:Accept	tcl/sara.tcl	/^proc SARA:Accept {instance time input} {$/;"	p
+SARA:Init	tcl/sara.tcl	/^proc SARA:Init {instance admittanceFlag k0 k0j k1 kj1 k2 kj2 k3 kj3 k4 kj4 kn kjn sig1 sigj1 sig/;"	p
+SARA:Phi	tcl/sara.tcl	/^proc SARA:Phi {sigma_i delta_n} {$/;"	p
+SARA:Step	tcl/sara.tcl	/^proc SARA:Step {instance time input} {  $/;"	p
+SARA:Step2	tcl/sara.tcl	/^proc SARA:Step2 {instance time input} {  $/;"	p
+SARA:poly_coeffs	tcl/sara.tcl	/^proc SARA:poly_coeffs {instance time input} {$/;"	p
+SARA:poly_deriv	tcl/sara.tcl	/^proc SARA:poly_deriv {instance time input} {$/;"	p
+SARA:q0	tcl/sara.tcl	/^proc SARA:q0 {sigma_i delta_n n} {$/;"	p
+SARA:q1	tcl/sara.tcl	/^proc SARA:q1 {sigma_i delta_n n} {$/;"	p
+SARA:q2	tcl/sara.tcl	/^proc SARA:q2 {sigma_i delta_n n} {$/;"	p
+SARA:zeta	tcl/sara.tcl	/^proc SARA:zeta {sigma_i delta_n} {$/;"	p
+SOLVER	src/saber.c	/^#define SOLVER /;"	d	file:
+SOLVER_NAME	src/saber.c	/^#define SOLVER_NAME /;"	d	file:
+START	include/saber.h	/^enum call_tp { INIT,STEP,ACCEPT,START,END };$/;"	e	enum:call_tp
+STEP	include/saber.h	/^enum call_tp { INIT,STEP,ACCEPT,START,END };$/;"	e	enum:call_tp
+SUM	src/deriv.c	/^#define SUM(/;"	d	file:
+SUMUP	src/poly.c	/^int SUMUP(int x) {$/;"	f	typeref:typename:int
+Saberdir	makefile	/^Saberdir=C:\/Synopsys\/SaberRD64\/U-2023.06\/64\/include$/;"	m
+Saberinc	makefile	/^Saberinc=C:\/Synopsys\/SaberRD64\/U-2023.06\/64\/bin$/;"	m
+Solver	py/read_obj.py	/^class Solver:$/;"	c
+Solver	py/sara.py	/^class Solver:$/;"	c
+Solver_t	include/sara.h	/^struct Solver_t {$/;"	s
+USE_DOUBLE	include/central.h	/^#define USE_DOUBLE /;"	d
+Vals	include/poly.h	/^enum values_type_sel { Roots, Vals};$/;"	e	enum:values_type_sel
+Y	py/plot_pz.py	/^	Y=df.k0\/(df.f+df.s0)$/;"	v
+_DEPS	makefile	/^_DEPS=pade.h sara.h poly.h linear.h deriv.h interpolate.h central.h log.h ll.h$/;"	m
+_OBJ	makefile	/^_OBJ=pade.o sara.o poly.o linear.o deriv.o interpolate.o saber.o ll.o log.o$/;"	m
+__CENTRAL_H__	include/central.h	/^#define __CENTRAL_H__$/;"	d
+__CSV_H__	include/csv.h	/^#define __CSV_H__$/;"	d
+__DDIFF_H__	include/ddiff.h	/^#define __DDIFF_H__$/;"	d
+__INTERP_H__	include/interpolate.h	/^#define __INTERP_H__$/;"	d
+__LINEAR_H__	include/linear.h	/^#define __LINEAR_H__$/;"	d
+__LINKED_LIST_H__	include/ll.h	/^#define __LINKED_LIST_H__$/;"	d
+__LOG_H__	include/log.h	/^#define __LOG_H__$/;"	d
+__PADE_H__	include/pade.h	/^#define __PADE_H__$/;"	d
+__POLY_H__	include/poly.h	/^#define __POLY_H__$/;"	d
+__SI_CONV__	include/si_conv.h	/^#define __SI_CONV__$/;"	d
+__SOLVER_H__	include/sara.h	/^#define __SOLVER_H__$/;"	d
+__add__	py/poly.py	/^	def __add__(self,rhs:'Poly'):$/;"	m	class:Poly
+__call__	py/pade.py	/^	def __call__(self,x:float) -> float:$/;"	m	class:Pade	typeref:typename:float
+__call__	py/poly.py	/^	def __call__(self,x:float) -> float:$/;"	m	class:Poly	typeref:typename:float
+__call__	py/quad.py	/^	def __call__(self,t,v):$/;"	m	class:quad
+__init__	py/pade.py	/^	def __init__(self, val):$/;"	m	class:max_monad
+__init__	py/pade.py	/^	def __init__(self,n:Poly,d:Poly,k0:float=0.):$/;"	m	class:Pade
+__init__	py/poly.py	/^	def __init__(self,c:list,pat:bool=False,pag:bool=False,roots=False):$/;"	m	class:Poly
+__init__	py/quad.py	/^	def __init__(self) -> None:$/;"	m	class:quad	typeref:typename:None
+__init__	py/sara.py	/^	def __init__(self,p:Pade):$/;"	m	class:Solver
+__len__	py/poly.py	/^	def __len__(self):$/;"	m	class:Poly
+__mul__	py/poly.py	/^	def __mul__(self,rhs:'Poly|float'):$/;"	m	class:Poly
+__pow__	py/poly.py	/^	def __pow__(self,p):$/;"	m	class:Poly
+__radd__	py/poly.py	/^	def __radd__(self,rhs:'Poly'):$/;"	m	class:Poly
+__repr__	py/pade.py	/^	def __repr__(self):$/;"	m	class:Pade
+__repr__	py/pade.py	/^	def __repr__(self):$/;"	m	class:max_monad
+__repr__	py/poly.py	/^	def __repr__(self):$/;"	m	class:Poly
+__repr__	py/sara.py	/^	def __repr__(self):$/;"	m	class:Solver
+__sub__	py/poly.py	/^	def __sub__(self,rhs):$/;"	m	class:Poly
+_fac	src/csv.c	/^int _fac(int i) {$/;"	f	typeref:typename:int
+a	py/func_test.py	/^		a = tanh(-x)$/;"	v
+a	py/pade.py	/^		a=1\/L(freq)$/;"	v
+aa	py/main.py	/^	aa,bb=solve_system(dd,3,4)$/;"	v
+accept	src/sara.c	/^prec_t accept(struct Solver_t * SOLV, prec_t inpt, prec_t curr_t) {$/;"	f	typeref:typename:prec_t
+add	src/ll.c	/^int add(char * name, void * ptr) {$/;"	f	typeref:typename:int
+app	py/func_test.py	/^	app = pg.mkQApp()$/;"	v
+approx	py/deriv.py	/^		approx=eval_stencil(l,x1,h,i+1,stencils[7][i])$/;"	v
+approx	py/deriv.py	/^	approx=eval_stencil(l,x1,2,3,stencils[7][0])$/;"	v
+approx	py/func_test.py	/^	approx = []$/;"	v
+approx	py/main.py	/^		approx=eval_stencil(L,x,h,i+1,stencils[j][i])$/;"	v
+approx	py/main.py	/^	approx = lambda x:eval_pade_p(num,denom,x)$/;"	f
+approx	py/quad.py	/^	approx=quad()$/;"	v
+approxs	py/pade.py	/^	approxs=[]$/;"	v
+arg	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::arg {z1} {$/;"	p	namespace:::math::complexnumbers
+args	.vscode/launch.json	/^            "args": [],$/;"	a	object:configurations.0
+args	.vscode/launch.json	/^            "args": [],$/;"	a	object:configurations.1
+args	.vscode/launch.json	/^            "args": [],$/;"	a	object:configurations.3
+args	.vscode/tasks.json	/^            "args": [ ],$/;"	a	object:tasks.0
+axs	py/sara.py	/^	fig,axs = plt.subplots(2,2,sharex='row') #pyright:ignore$/;"	v
+b	py/func_test.py	/^		b = sinh(-x,nt-1)\/cosh(-x,nt)$/;"	v
+b	py/pade.py	/^		b=1\/s(freq).real$/;"	v
+bb	py/main.py	/^	aa,bb=solve_system(dd,3,4)$/;"	v
+bi_find_roots	py/poly.py	/^def bi_find_roots(p:Poly):$/;"	f
+binaryArgs	.vscode/settings.json	/^            "binaryArgs": []$/;"	a	object:makefile.launchConfigurations.0
+binaryPath	.vscode/settings.json	/^            "binaryPath": "c:\\\\Users\\\\usr\\\\Downloads\\\\recursive_conv-master\\\\recursive/;"	s	object:makefile.launchConfigurations.0
+bind	py/pade.py	/^	def bind(self,val) -> 'max_monad':$/;"	m	class:max_monad	typeref:typename:'max_monad'
+c	py/deriv.py	/^	c = Poly(L_derivs[::-1])$/;"	v
+call_pade_param	py/plot_pz.py	/^def call_pade_param(n,d):$/;"	f
+call_saber_api	main.c	/^void call_saber_api(struct Pade_t * p) {$/;"	f	typeref:typename:void
+call_tp	include/saber.h	/^enum call_tp { INIT,STEP,ACCEPT,START,END };$/;"	g
+cc	makefile	/^cc=gcc$/;"	m
+ccbrt	src/poly.c	/^prec_c_t ccbrt(prec_c_t z) {$/;"	f	typeref:typename:prec_c_t
+centerline	src/pade.c	/^void centerline(int num) {$/;"	f	typeref:typename:void
+cf	py/plot_pz.py	/^from scipy.optimize import curve_fit as cf$/;"	x	nameref:unknown:curve_fit
+clean	makefile	/^clean:$/;"	t
+coeff	include/poly.h	/^	prec_c_t coeff;$/;"	m	struct:Polynomial_t	typeref:typename:prec_c_t
+command	.vscode/tasks.json	/^            "command": "C:\\\\msys64\\\\mingw64\\\\bin\\\\mingw32-make.exe",$/;"	s	object:tasks.0
+command	compile_commands.json	/^    "command": "gcc -c -o obj\/deriv.o src\/deriv.c -Iinclude -fPIC -g"$/;"	s	object:4
+command	compile_commands.json	/^    "command": "gcc -c -o obj\/interpolate.o src\/interpolate.c -Iinclude -fPIC -g"$/;"	s	object:5
+command	compile_commands.json	/^    "command": "gcc -c -o obj\/linear.o src\/linear.c -Iinclude -fPIC -g"$/;"	s	object:3
+command	compile_commands.json	/^    "command": "gcc -c -o obj\/pade.o src\/pade.c -Iinclude -fPIC -g"$/;"	s	object:0
+command	compile_commands.json	/^    "command": "gcc -c -o obj\/poly.o src\/poly.c -Iinclude -fPIC -g"$/;"	s	object:2
+command	compile_commands.json	/^    "command": "gcc -c -o obj\/sara.o src\/sara.c -Iinclude -fPIC -g"$/;"	s	object:1
+command	compile_commands.json	/^    "command": "gcc -m32 -fPIC -Wall -c saber.c -o saber.dll -I\/usr\/include\/saber\/ -Iinclude/;"	s	object:7
+command	compile_commands.json	/^    "command": "gcc -o sara_test main.c obj\/pade.o obj\/sara.o obj\/poly.o obj\/linear.o obj\/d/;"	s	object:6
+complex	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::complex {real imag} {$/;"	p	namespace:::math::complexnumbers
+complex_str	py/pade.py	/^def complex_str(a:complex|float):$/;"	f
+configurations	.vscode/launch.json	/^    "configurations": [$/;"	a
+conj	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::conj {z1} {$/;"	p	namespace:::math::complexnumbers
+console	.vscode/launch.json	/^            "console": "externalTerminal"$/;"	s	object:configurations.1
+contents	include/ll.h	/^	void * contents;$/;"	m	struct:node	typeref:typename:void *
+conv	py/quad.py	/^def conv(x,y):$/;"	f
+cos	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::cos {z1} {$/;"	p	namespace:::math::complexnumbers
+cosh	py/func_test.py	/^def cosh(x:float,nt:int):$/;"	f
+create_approx	py/pade.py	/^def create_approx(x):$/;"	f
+create_pade	py/plot_pz.py	/^def create_pade(n:int,d:int) -> Callable:$/;"	f	typeref:typename:Callable
+cubic_find_roots	py/poly.py	/^def cubic_find_roots(p:Poly):$/;"	f
+cubic_find_roots_new	py/poly.py	/^def cubic_find_roots_new(p:Poly):$/;"	f
+curr_t	include/sara.h	/^	prec_t curr_t; \/* The last _actual_ time *\/$/;"	m	struct:Solver_t	typeref:typename:prec_t
+curr_x	include/sara.h	/^	prec_t curr_x; \/* The last _actual_ value *\/$/;"	m	struct:Solver_t	typeref:typename:prec_t
+cwd	.vscode/launch.json	/^            "cwd": "${fileDirname}",$/;"	s	object:configurations.0
+cwd	.vscode/launch.json	/^            "cwd": "${fileDirname}",$/;"	s	object:configurations.1
+cwd	.vscode/launch.json	/^            "cwd": "${fileDirname}",$/;"	s	object:configurations.3
+cwd	.vscode/settings.json	/^            "cwd": "c:\\\\Users\\\\usr\\\\Downloads\\\\recursive_conv-master\\\\recursive_conv",$/;"	s	object:makefile.launchConfigurations.0
+d	py/poly.py	/^	d=Poly([5,11,1])$/;"	v
+d1	py/poly.py	/^	d1=d.get_roots()$/;"	v
+dd	py/ddiff.py	/^	dd=ddiff(xs,ys)$/;"	v
+dd	py/main.py	/^	dd=scale_to_taylor(ddiff(xs,ys))$/;"	v
+ddiff	py/ddiff.py	/^def ddiff(x:Iterable, y:Iterable,ne:int=-1):$/;"	f
+denom	include/pade.h	/^	struct Polynomial_t * denom; \/* The denominator(s) *\/$/;"	m	struct:Pade_t	typeref:struct:Polynomial_t *
+denom	py/main.py	/^	denom = Poly(bb[::-1]) #pyright:ignore$/;"	v
+depress	py/poly.py	/^	def depress(self) ->'Poly':$/;"	m	class:Poly	typeref:typename:'Poly'
+description	.vscode/launch.json	/^                    "description": "Enable pretty-printing for gdb",$/;"	s	object:configurations.0.setupCommands.0
+description	.vscode/launch.json	/^                    "description": "Enable pretty-printing for gdb",$/;"	s	object:configurations.2.setupCommands.0
+description	.vscode/launch.json	/^                    "description": "Enable pretty-printing for gdb",$/;"	s	object:configurations.3.setupCommands.0
+description	.vscode/launch.json	/^                    "description": "Set Disassembly Flavor to Intel",$/;"	s	object:configurations.0.setupCommands.1
+description	.vscode/launch.json	/^                    "description": "Set Disassembly Flavor to Intel",$/;"	s	object:configurations.2.setupCommands.1
+description	.vscode/launch.json	/^                    "description": "Set Disassembly Flavor to Intel",$/;"	s	object:configurations.3.setupCommands.1
+detail	.vscode/launch.json	/^            "detail": "preLaunchTask: Build the project",$/;"	s	object:configurations.3
+detail	.vscode/tasks.json	/^            "detail": "Task generated by Debugger."$/;"	s	object:tasks.0
+df	py/pade.py	/^	df=pd.DataFrame(0,index=fs,columns=['L','H','delta'])$/;"	v
+df	py/plot_pz.py	/^df=pd.read_csv("results\/zbus2.csv")$/;"	v
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)+f(x-h)$/;"	f	function:fivept_2	file:
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)-f(x-h)$/;"	f	function:fivept	file:
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)-f(x-h)$/;"	f	function:ninept	file:
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)-f(x-h)$/;"	f	function:ninept_3	file:
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)-f(x-h)$/;"	f	function:ninept_7	file:
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)-f(x-h)$/;"	f	function:sevenpt	file:
+diff	py/deriv.py	/^	diff = lambda h:f(x+h)-f(x-h)$/;"	f	function:sevenpt_3	file:
+diff	py/poly.py	/^	def diff(self):$/;"	m	class:Poly
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:0
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:1
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:2
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:3
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:4
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:5
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:6
+directory	compile_commands.json	/^    "directory": "\/home\/wmc\/Documents\/fdep\/loose_scripts\/sara",$/;"	s	object:7
+divided_difference	src/ddiff.c	/^prec_t * divided_difference(prec_t * x,prec_t *y, int num_ele) {$/;"	f	typeref:typename:prec_t *
+dll_cflags	makefile	/^dll_cflags=-DADD_EXPORTS -DGW32 -D_MSC_VER -DDLL$/;"	m
+dll_eflags	makefile	/^dll_eflags=-s -shared -Wl,--subsystem,windows -static-libgcc -DGW32 -fPIC$/;"	m
+do_setup	src/saber.c	/^struct Solver_t * do_setup(double * in) {$/;"	f	typeref:struct:Solver_t *
+double_sort	src/linear.c	/^void double_sort(prec_c_t ** mat, int m, int n) {$/;"	f	typeref:typename:void
+dp	py/quad.py	/^	dp=p.diff()$/;"	v
+end	py/sara.py	/^	end=1000$/;"	v
+enqueue	py/sara.py	/^def enqueue(val,lis):$/;"	f
+environment	.vscode/launch.json	/^            "environment": [],$/;"	a	object:configurations.0
+environment	.vscode/launch.json	/^            "environment": [],$/;"	a	object:configurations.1
+environment	.vscode/launch.json	/^            "environment": [],$/;"	a	object:configurations.3
+eqs	include/sara.h	/^	struct Pade_t * eqs;$/;"	m	struct:Solver_t	typeref:struct:Pade_t *
+err	py/deriv.py	/^		err = abs((L_derivs[i]-approx)\/L_derivs[i])$/;"	v
+err	py/func_test.py	/^	err = []$/;"	v
+eval_p	py/pfd.py	/^def eval_p(t,z) -> float:$/;"	f	typeref:typename:float
+eval_pade	py/pade.py	/^def eval_pade(aa,bb, x):$/;"	f
+eval_pade_p	py/main.py	/^def eval_pade_p(num:Poly,denom:Poly,x:float):$/;"	f
+eval_sd	py/pfd.py	/^def eval_sd(t,z):$/;"	f
+eval_stencil	py/deriv.py	/^def eval_stencil(f,x,h,p,coeffs):$/;"	f
+eval_with_roots	src/pade.c	/^prec_c_t eval_with_roots(struct Pade_t * self,prec_c_t s) {$/;"	f	typeref:typename:prec_c_t
+existing	.vscode/launch.json	/^            "existing": false,$/;"	b	object:configurations.3
+exp	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::exp {z1} {$/;"	p	namespace:::math::complexnumbers
+externalConsole	.vscode/launch.json	/^            "externalConsole": false,$/;"	b	object:configurations.0
+externalConsole	.vscode/launch.json	/^            "externalConsole": false,$/;"	b	object:configurations.3
+f4	py/pade.py	/^	f4=fbase*1e4$/;"	v
+f5	py/pade.py	/^	f5=fbase*1e5$/;"	v
+f6	py/pade.py	/^	f6=fbase*1e6$/;"	v
+f_1e5	py/sara.py	/^	f_1e5=run(solv,"vsig_low.csv")$/;"	v
+f_1e8	py/sara.py	/^	f_1e8=run(solv,"vsig.csv")$/;"	v
+fac	py/func_test.py	/^def fac(x:int):$/;"	f
+fac	py/pade.py	/^from math import log10,ceil,exp,atan, factorial as fac$/;"	x	nameref:unknown:factorial
+fac	src/ddiff.c	/^int64_t fac(int x) {$/;"	f	typeref:typename:int64_t
+fac	src/deriv.c	/^int64_t fac(int x) {$/;"	f	typeref:typename:int64_t
+fbase	py/pade.py	/^	fbase=np.linspace(1,10,10)$/;"	v
+fig	py/sara.py	/^	fig,axs = plt.subplots(2,2,sharex='row') #pyright:ignore$/;"	v
+file	compile_commands.json	/^    "file": "main.c",$/;"	s	object:6
+file	compile_commands.json	/^    "file": "saber.c",$/;"	s	object:7
+file	compile_commands.json	/^    "file": "src\/deriv.c",$/;"	s	object:4
+file	compile_commands.json	/^    "file": "src\/interpolate.c",$/;"	s	object:5
+file	compile_commands.json	/^    "file": "src\/linear.c",$/;"	s	object:3
+file	compile_commands.json	/^    "file": "src\/pade.c",$/;"	s	object:0
+file	compile_commands.json	/^    "file": "src\/poly.c",$/;"	s	object:2
+file	compile_commands.json	/^    "file": "src\/sara.c",$/;"	s	object:1
+find_obj	src/ll.c	/^void * find_obj(char * name) {$/;"	f	typeref:typename:void *
+fivept	py/deriv.py	/^def fivept(f,x,h):$/;"	f
+fivept_2	py/deriv.py	/^def fivept_2(f,x,h):$/;"	f
+flip_arr	src/poly.c	/^void flip_arr(prec_c_t * arr, int n) {$/;"	f	typeref:typename:void
+format_float	py/pade.py	/^def format_float(f:complex|float) -> str:$/;"	f	typeref:typename:str
+freq	py/plot_pz.py	/^freq=df.w$/;"	v
+freq	py/sara.py	/^	freq=1e7$/;"	v
+freqs	py/plot_pz.py	/^freqs=[10**i for i in range(3,9)]$/;"	v
+from_si	src/si_conv.c	/^double from_si(char* str) {$/;"	f	typeref:typename:double
+fs	py/pade.py	/^	fs=np.append(f4,np.append(f5,f6))$/;"	v
+get_coeff_str	py/pade.py	/^	def get_coeff_str(self)->str:$/;"	m	class:Pade	typeref:typename:str
+get_err	py/pade.py	/^def get_err(rep,plot=False):$/;"	f
+get_roots	py/poly.py	/^	def get_roots(self) -> 'Poly':$/;"	m	class:Poly	typeref:typename:'Poly'
+group	.vscode/tasks.json	/^            "group": {$/;"	o	object:tasks.0
+h	py/deriv.py	/^	h=10$/;"	v
+h12	py/plot_pz.py	/^h12 = run_optim(1,2)$/;"	v
+h23	py/plot_pz.py	/^h23 = run_optim(2,3)$/;"	v
+hello_cmd	test.c	/^static int hello_cmd(ClientData cdata, Tcl_Interp *interp, int objc, Tcl_Obj *const objv[]) {$/;"	f	typeref:typename:int	file:
+hello_init	test.c	/^int DLLEXPORT hello_init(Tcl_Interp * interp) {$/;"	f	typeref:typename:int DLLEXPORT
+highest_power	py/pade.py	/^	def highest_power(self):$/;"	m	class:Pade
+iL	src/saber.c	/^#define iL /;"	d	file:
+ic	py/pade.py	/^	ic=lambda a: isinstance(a,complex) and a.imag!=0$/;"	f	function:complex_str	file:
+id	include/hash_table.h	/^	int id;$/;"	m	struct:node	typeref:typename:int
+ignoreFailures	.vscode/launch.json	/^                    "ignoreFailures": true$/;"	b	object:configurations.0.setupCommands.0
+ignoreFailures	.vscode/launch.json	/^                    "ignoreFailures": true$/;"	b	object:configurations.0.setupCommands.1
+ignoreFailures	.vscode/launch.json	/^                    "ignoreFailures": true$/;"	b	object:configurations.2.setupCommands.0
+ignoreFailures	.vscode/launch.json	/^                    "ignoreFailures": true$/;"	b	object:configurations.2.setupCommands.1
+ignoreFailures	.vscode/launch.json	/^                    "ignoreFailures": true$/;"	b	object:configurations.3.setupCommands.0
+ignoreFailures	.vscode/launch.json	/^                    "ignoreFailures": true$/;"	b	object:configurations.3.setupCommands.1
+imag	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::imag {z1} {$/;"	p	namespace:::math::complexnumbers
+index_of_char	src/si_conv.c	/^int index_of_char(char *src,char to_find) {$/;"	f	typeref:typename:int
+inner	py/pade.py	/^	def inner(x):$/;"	f	function:twopt	file:
+inner	py/plot_pz.py	/^	def inner(*vals):$/;"	f	function:create_pade	file:
+int_v	py/quad.py	/^	int_v = []$/;"	v
+interpolate	src/interpolate.c	/^prec_t interpolate(prec_t x1, prec_t y1, prec_t x2, prec_t y2, prec_t xn) {$/;"	f	typeref:typename:prec_t
+isDefault	.vscode/launch.json	/^            "isDefault": true,$/;"	b	object:configurations.3
+isDefault	.vscode/tasks.json	/^                "isDefault": true$/;"	b	object:tasks.0.group
+j	py/main.py	/^		j=7$/;"	v
+kind	.vscode/tasks.json	/^                "kind": "build",$/;"	s	object:tasks.0.group
+l	py/deriv.py	/^	l = lambda s:L(s)-L(x0)$/;"	f
+l	py/pade.py	/^		l=lambda s:L(s)#-L(x1)$/;"	f	function:create_approx	file:
+l	py/sara.py	/^		l=lambda s:L(s)-L(x1)$/;"	f	function:load_approx	file:
+l1	py/pade.py	/^		l1=lambda s:L(s)-L(x1)$/;"	f	function:create_approx	file:
+label	.vscode/tasks.json	/^            "label": "Build the project",$/;"	s	object:tasks.0
+ladder	py/plot_pz.py	/^ladder=pd.read_csv("results\/Y_ladder.csv")$/;"	v
+left	include/hash_table.h	/^	struct node * left;$/;"	m	struct:node	typeref:struct:node *
+lf	src/log.c	/^FILE * lf=NULL;$/;"	v	typeref:typename:FILE *
+load_approx	py/sara.py	/^def load_approx(i)->Pade:$/;"	f	typeref:typename:Pade
+log	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::log {z1} {$/;"	p	namespace:::math::complexnumbers
+log_close	src/log.c	/^void log_close() {$/;"	f	typeref:typename:void
+log_err	src/log.c	/^void log_err(char * msg) {$/;"	f	typeref:typename:void
+log_init	src/log.c	/^void log_init(char * log_name){$/;"	f	typeref:typename:void
+log_msg	src/log.c	/^void log_msg(char * msg) {$/;"	f	typeref:typename:void
+log_params	src/saber.c	/^void log_params(double in[2]) {$/;"	f	typeref:typename:void
+log_warn	src/log.c	/^void log_warn(char * msg) {$/;"	f	typeref:typename:void
+lower_idx	py/plot_pz.py	/^lower_idx=0$/;"	v
+main	main.c	/^int main() {$/;"	f	typeref:typename:int
+main	print_solver.c	/^int main(int argc, char** argv) {$/;"	f	typeref:typename:int
+main	src/si_conv.c	/^int main() {$/;"	f	typeref:typename:int
+make	src/ll.c	/^struct node * make(char * name, void * ptr) {$/;"	f	typeref:struct:node *
+makefile.launchConfigurations	.vscode/settings.json	/^    "makefile.launchConfigurations": [$/;"	a
+makefile.makePath	.vscode/settings.json	/^    "makefile.makePath": "C:\\\\\\\\msys64\\\\\\\\mingw64\\\\\\\\bin\\\\\\\\mingw32-make.exe"$/;"	s
+mat_free	src/linear.c	/^void mat_free(prec_c_t ** A, int m) {$/;"	f	typeref:typename:void
+mat_init	src/linear.c	/^prec_c_t ** mat_init(int m, int n, size_t size) {$/;"	f	typeref:typename:prec_c_t **
+mat_iter	src/linear.c	/^void mat_iter(prec_c_t ** mat,int m, int n) {$/;"	f	typeref:typename:void
+mat_mul_vec	src/linear.c	/^prec_c_t * mat_mul_vec(prec_c_t **mat, prec_c_t * v, int m, int n) {$/;"	f	typeref:typename:prec_c_t *
+mat_print	src/linear.c	/^void mat_print(prec_c_t ** mat,int m, int n) {$/;"	f	typeref:typename:void
+max_monad	py/pade.py	/^class max_monad:$/;"	c
+miDebuggerPath	.vscode/launch.json	/^            "miDebuggerPath": "\/path\/to\/gdb",$/;"	s	object:configurations.2
+miDebuggerPath	.vscode/launch.json	/^            "miDebuggerPath": "\/usr\/bin\/gdb",$/;"	s	object:configurations.0
+miDebuggerPath	.vscode/launch.json	/^            "miDebuggerPath": "gdb"$/;"	s	object:configurations.3
+min_err	py/pade.py	/^	min_err=1e9$/;"	v
+min_x0	py/pade.py	/^	min_x0=1e9$/;"	v
+mod	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::mod {z1} {$/;"	p	namespace:::math::complexnumbers
+mode	include/sara.h	/^	enum part_tp mode;$/;"	m	struct:Solver_t	typeref:enum:part_tp
+mul_all	py/poly.py	/^def mul_all(l:list[float],c:float):$/;"	f
+name	.vscode/launch.json	/^            "name": "(Windows) Launch",$/;"	s	object:configurations.1
+name	.vscode/launch.json	/^            "name": "(gdb) Attach",$/;"	s	object:configurations.2
+name	.vscode/launch.json	/^            "name": "(gdb) Launch",$/;"	s	object:configurations.0
+name	.vscode/launch.json	/^            "name": "C\/C++: C:\\\\msys64\\\\mingw64\\\\bin\\\\mingw32-make.exe build and debug /;"	s	object:configurations.3
+name	include/hash_table.h	/^	char * name;$/;"	m	struct:node	typeref:typename:char *
+name	include/ll.h	/^	char * name;$/;"	m	struct:node	typeref:typename:char *
+ne	py/ddiff.py	/^	ne=10$/;"	v
+ne	py/main.py	/^	ne=10$/;"	v
+newton	py/poly.py	/^def newton(f:Poly,xn:float,err:float=1e-8):$/;"	f
+newton	src/poly.c	/^prec_c_t newton(struct Polynomial_t * f, prec_c_t xn, prec_c_t err) {$/;"	f	typeref:typename:prec_c_t
+next	include/ll.h	/^	struct node * next;$/;"	m	struct:node	typeref:struct:node *
+ninept	py/deriv.py	/^def ninept(f,x,h):$/;"	f
+ninept_2	py/deriv.py	/^def ninept_2(f,x,h):$/;"	f
+ninept_3	py/deriv.py	/^def ninept_3(f,x,h):$/;"	f
+ninept_4	py/deriv.py	/^def ninept_4(f,x,h):$/;"	f
+ninept_5	py/deriv.py	/^def ninept_5(f,x,h):$/;"	f
+ninept_6	py/deriv.py	/^def ninept_6(f,x,h):$/;"	f
+ninept_7	py/deriv.py	/^def ninept_7(f,x,h):$/;"	f
+node	include/hash_table.h	/^struct node {$/;"	s
+node	include/ll.h	/^struct node {$/;"	s
+np	py/deriv.py	/^import numpy as np$/;"	I	nameref:module:numpy
+np	py/main.py	/^import numpy as np$/;"	I	nameref:module:numpy
+np	py/pade.py	/^import numpy as np$/;"	I	nameref:module:numpy
+np	py/plot_pz.py	/^import numpy as np$/;"	I	nameref:module:numpy
+np	py/quad.py	/^import numpy as np$/;"	I	nameref:module:numpy
+np	py/sara.py	/^import numpy as np$/;"	I	nameref:module:numpy
+nt	py/func_test.py	/^	nt = 4$/;"	v
+num	include/pade.h	/^	struct Polynomial_t * num; \/* The numerator(s) *\/$/;"	m	struct:Pade_t	typeref:struct:Polynomial_t *
+num	py/main.py	/^	num = Poly(aa[::-1]) #pyright:ignore$/;"	v
+num_calls	include/sara.h	/^	unsigned int num_calls;$/;"	m	struct:Solver_t	typeref:typename:unsigned int
+num_steps	include/sara.h	/^	unsigned int num_steps;$/;"	m	struct:Solver_t	typeref:typename:unsigned int
+num_terms	include/poly.h	/^	int num_terms;$/;"	m	struct:Polynomial_t	typeref:typename:int
+o	py/deriv.py	/^	o=7$/;"	v
+offset	include/pade.h	/^	prec_c_t offset; \/* Once solved, this saves K_0 if it exists *\/$/;"	m	struct:Pade_t	typeref:typename:prec_c_t
+options	.vscode/tasks.json	/^            "options": {$/;"	o	object:tasks.0
+order	include/sara.h	/^	unsigned int order;$/;"	m	struct:Solver_t	typeref:typename:unsigned int
+ordinals	py/deriv.py	/^	ordinals = ["first","second","third","fourth","fifth","sixth","seventh"]$/;"	v
+p	py/pade.py	/^	s,p=create_approx(1e6)$/;"	v
+p	py/quad.py	/^	p=Poly([1,2,2,1])$/;"	v
+p	py/sara.py	/^	p=load_approx(1)$/;"	v
+p1	py/func_test.py	/^	p1 = win.addPlot()$/;"	v
+p2	py/func_test.py	/^	p2 = win.addPlot()$/;"	v
+pa	main.c	/^void pa(prec_c_t *arr, int ne)$/;"	f	typeref:typename:void
+pade_create_fit	src/pade.c	/^struct Pade_t * pade_create_fit(struct Polynomial_t * taylor,int m) {$/;"	f	typeref:struct:Pade_t *
+pade_eval	src/pade.c	/^prec_c_t pade_eval(struct Pade_t * self, prec_c_t s) {$/;"	f	typeref:typename:prec_c_t
+pade_free	src/pade.c	/^void pade_free(struct Pade_t * self) {$/;"	f	typeref:typename:void
+pade_init	src/pade.c	/^struct Pade_t * pade_init(prec_c_t *A, prec_c_t *B,int M, int N) {$/;"	f	typeref:struct:Pade_t *
+pade_init_poly	src/pade.c	/^struct Pade_t * pade_init_poly(struct Polynomial_t * num, struct Polynomial_t * denom) {$/;"	f	typeref:struct:Pade_t *
+pade_init_with_offset	src/pade.c	/^struct Pade_t * pade_init_with_offset(prec_c_t *A, prec_c_t *B,int M, int N,prec_c_t offset) {$/;"	f	typeref:struct:Pade_t *
+pade_iter	src/pade.c	/^void pade_iter(struct Pade_t * self) {$/;"	f	typeref:typename:void
+pade_print	src/pade.c	/^void pade_print(struct Pade_t * self) {$/;"	f	typeref:typename:void
+pade_print_roots	src/pade.c	/^void pade_print_roots(struct Pade_t * self) {$/;"	f	typeref:typename:void
+pade_separate	src/pade.c	/^struct Pade_t * pade_separate(struct Pade_t * self) {$/;"	f	typeref:struct:Pade_t *
+part_tp	include/sara.h	/^enum part_tp { INDUCTANCE, ADMITTANCE};$/;"	g
+pascal	py/pade.py	/^def pascal(row,invert=True) -> ndarray:$/;"	f	typeref:typename:ndarray
+pascal	py/pascal_test.py	/^def pascal(row):$/;"	f
+pascal	src/poly.c	/^int * pascal(int row, int invert) {$/;"	f	typeref:typename:int *
+pd	py/pade.py	/^import pandas as pd$/;"	I	nameref:module:pandas
+pd	py/plot_pz.py	/^import pandas as pd$/;"	I	nameref:module:pandas
+pd	py/quad.py	/^import pandas as pd$/;"	I	nameref:module:pandas
+pd	py/sara.py	/^import pandas as pd$/;"	I	nameref:module:pandas
+pg	py/func_test.py	/^import pyqtgraph as pg$/;"	I	nameref:module:pyqtgraph
+pg	py/main.py	/^import pyqtgraph as pg$/;"	I	nameref:module:pyqtgraph
+pi	py/sara.py	/^	pi=3.14$/;"	v
+plot_L	py/main.py	/^def plot_L():$/;"	f
+plt	py/pade.py	/^from matplotlib import pyplot as plt$/;"	x	nameref:unknown:pyplot
+plt	py/plot_pz.py	/^from matplotlib import pyplot as plt$/;"	x	nameref:unknown:pyplot
+plt	py/quad.py	/^from matplotlib import pyplot as plt$/;"	x	nameref:unknown:pyplot
+plt	py/sara.py	/^from matplotlib import pyplot as plt$/;"	x	nameref:unknown:pyplot
+poly_add	src/poly.c	/^struct Polynomial_t * poly_add(struct Polynomial_t * a, struct Polynomial_t * b) {$/;"	f	typeref:struct:Polynomial_t *
+poly_depress	src/poly.c	/^void poly_depress(struct Polynomial_t * self) {$/;"	f	typeref:typename:void
+poly_diff	src/poly.c	/^struct Polynomial_t * poly_diff(struct Polynomial_t * self) {$/;"	f	typeref:struct:Polynomial_t *
+poly_eval	src/poly.c	/^prec_c_t poly_eval(struct Polynomial_t * a, prec_c_t val) {$/;"	f	typeref:typename:prec_c_t
+poly_free	src/poly.c	/^void poly_free(struct Polynomial_t * p) {$/;"	f	typeref:typename:void
+poly_get_roots	src/poly.c	/^struct Polynomial_t * poly_get_roots(struct Polynomial_t * p) {$/;"	f	typeref:struct:Polynomial_t *
+poly_init_bare	src/poly.c	/^struct Polynomial_t * poly_init_bare(int num_terms) {$/;"	f	typeref:struct:Polynomial_t *
+poly_iter	src/poly.c	/^void poly_iter(struct Polynomial_t * self) {$/;"	f	typeref:typename:void
+poly_mul	src/poly.c	/^struct Polynomial_t * poly_mul(struct Polynomial_t * a, struct Polynomial_t * b) {$/;"	f	typeref:struct:Polynomial_t *
+poly_print	src/poly.c	/^void poly_print(struct Polynomial_t * p) {$/;"	f	typeref:typename:void
+poly_recenter	src/poly.c	/^struct Polynomial_t * poly_recenter(struct Polynomial_t * src, prec_c_t c) {$/;"	f	typeref:struct:Polynomial_t *
+poly_sd_1term	src/poly.c	/^struct Polynomial_t * poly_sd_1term(struct Polynomial_t * num, prec_c_t z) {$/;"	f	typeref:struct:Polynomial_t *
+pow	py/pfd.py	/^def pow(a:float,b:float) -> float:$/;"	f	typeref:typename:float
+pow	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::pow {z1 z2} {$/;"	p	namespace:::math::complexnumbers
+preLaunchTask	.vscode/launch.json	/^            "preLaunchTask": "Build the project",$/;"	s	object:configurations.3
+prec_c_t	include/central.h	/^#define prec_c_t /;"	d
+prec_t	include/central.h	/^#define prec_t /;"	d
+print_arr	py/pascal_test.py	/^def print_arr(arr,arrows):$/;"	f
+print_mac	src/ddiff.c	/^void print_mac(float *c, int numele) {$/;"	f	typeref:typename:void
+print_obj	makefile	/^print_obj: print_solver.c$/;"	t
+print_pade	py/pade.py	/^def print_pade(aa:Sequence[float],bb:Sequence[float], base:float=0):$/;"	f
+print_results	main.c	/^void print_results(struct Solver_t * SOLV,prec_t result) {$/;"	f	typeref:typename:void
+problemMatcher	.vscode/tasks.json	/^            "problemMatcher": [$/;"	a	object:tasks.0
+program	.vscode/launch.json	/^            "program": "${fileDirname}\/${fileBasenameNoExtension}",$/;"	s	object:configurations.3
+program	.vscode/launch.json	/^            "program": "${workspaceFolder}\/sara_test",$/;"	s	object:configurations.0
+program	.vscode/launch.json	/^            "program": "${workspaceFolder}\/sara_test",$/;"	s	object:configurations.1
+program	.vscode/launch.json	/^            "program": "${workspaceFolder}\/sara_test",$/;"	s	object:configurations.2
+q1	py/sara.py	/^def q1(a:int,i:int,delta_n:float):$/;"	f
+q1	src/sara.c	/^prec_c_t q1(prec_c_t sigma_i,prec_c_t delta_n,int n) {$/;"	f	typeref:typename:prec_c_t
+q2	py/sara.py	/^def q2(a:int,i:float,delta_n:float) -> complex:$/;"	f	typeref:typename:complex
+q2	src/sara.c	/^prec_c_t q2(prec_c_t sigma_i,prec_c_t delta_n, int n) {$/;"	f	typeref:typename:prec_c_t
+q3	py/sara.py	/^def q3(a:int,i:int,delta_n:float) -> float:$/;"	f	typeref:typename:float
+q3	src/sara.c	/^prec_c_t q3(prec_c_t sigma_i,prec_c_t delta_n,int n) {$/;"	f	typeref:typename:prec_c_t
+q4	py/sara.py	/^def q4(a:int,i:int,delta_n:float) -> float:$/;"	f	typeref:typename:float
+q4	src/sara.c	/^prec_c_t q4(prec_c_t i,prec_c_t delta_n, int n) {$/;"	f	typeref:typename:prec_c_t
+qq	include/sara.h	/^	prec_c_t (*qq)(prec_c_t,prec_c_t,int);$/;"	m	struct:Solver_t	typeref:typename:prec_c_t (*)(prec_c_t,prec_c_t,int)
+quad	py/quad.py	/^class quad:$/;"	c
+quart_find_roots	py/poly.py	/^def quart_find_roots(p:Poly):$/;"	f
+read	py/print_solver.py	/^def read(fname):$/;"	f
+read_f	py/read_obj.py	/^def read_f(fname):$/;"	f
+read_poly	src/csv.c	/^struct Polynomial_t * read_poly(char* fname) {$/;"	f	typeref:struct:Polynomial_t *
+read_solver	src/sara.c	/^struct Solver_t * read_solver(char * fname) {$/;"	f	typeref:struct:Solver_t *
+read_solver	src/structio.c	/^struct Solver_t * read_solver(char * fname) {$/;"	f	typeref:struct:Solver_t *
+real	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::real {z1} {$/;"	p	namespace:::math::complexnumbers
+recenter	py/pascal_test.py	/^def recenter(l,c):$/;"	f
+recenter	py/poly.py	/^	def recenter(self,c):$/;"	m	class:Poly
+recenter_poly	py/pade.py	/^def recenter_poly(aa:Sequence[float],center:float):$/;"	f
+request	.vscode/launch.json	/^            "request": "attach",$/;"	s	object:configurations.2
+request	.vscode/launch.json	/^            "request": "launch",$/;"	s	object:configurations.0
+request	.vscode/launch.json	/^            "request": "launch",$/;"	s	object:configurations.1
+request	.vscode/launch.json	/^            "request": "launch",$/;"	s	object:configurations.3
+res	py/quad.py	/^	res=[]$/;"	v
+richardson	py/deriv.py	/^def richardson(f:Callable,x:float, order:int,h:float=1\/10):$/;"	f
+richardson_lut	py/deriv.py	/^def richardson_lut(arr:np.ndarray):$/;"	f
+right	include/hash_table.h	/^	struct node * right;$/;"	m	struct:node	typeref:struct:node *
+root	src/ll.c	/^struct node * root=NULL;$/;"	v	typeref:struct:node *
+roots_3	py/decompose.py	/^def roots_3(p:Poly):$/;"	f
+roots_binomial	src/poly.c	/^struct Polynomial_t * roots_binomial(struct Polynomial_t * self) {$/;"	f	typeref:struct:Polynomial_t *
+roots_trinomial	src/poly.c	/^struct Polynomial_t * roots_trinomial(struct Polynomial_t * self) {$/;"	f	typeref:struct:Polynomial_t *
+rref	src/linear.c	/^void rref(prec_c_t ** mat, int m, int n) {$/;"	f	typeref:typename:void
+run	py/sara.py	/^def run(solv, fname:str):$/;"	f
+run_optim	py/plot_pz.py	/^def run_optim(n,d):$/;"	f
+s	py/deriv.py	/^	s = lambda h:f(x+h)+f(x-h)$/;"	f	function:ninept_2	file:
+s	py/deriv.py	/^	s = lambda h:f(x+h)+f(x-h)$/;"	f	function:ninept_4	file:
+s	py/deriv.py	/^	s = lambda h:f(x+h)+f(x-h)$/;"	f	function:ninept_5	file:
+s	py/deriv.py	/^	s = lambda h:f(x+h)+f(x-h)$/;"	f	function:ninept_6	file:
+s	py/deriv.py	/^	s = lambda h:f(x+h)+f(x-h)$/;"	f	function:sevenpt_2	file:
+s	py/pade.py	/^	s,p=create_approx(1e6)$/;"	v
+s_shifted	py/pade.py	/^	s_shifted = deepcopy(s)$/;"	v
+saber	makefile	/^saber:$(OBJ) src\/saber.c$/;"	t
+sample_matrix	py/pade.py	/^def sample_matrix(M,N):$/;"	f
+sara_lib	makefile	/^sara_lib:$(OBJ)$/;"	t
+sara_test	makefile	/^sara_test:main.c $(OBJ)$/;"	t
+scale_to_taylor	py/ddiff.py	/^def scale_to_taylor(terms:list[float]):$/;"	f
+scale_to_taylor	src/ddiff.c	/^void scale_to_taylor(prec_t * terms, int num_ele) {$/;"	f	typeref:typename:void
+scale_to_taylor	src/deriv.c	/^void scale_to_taylor(prec_c_t * terms, int num_ele) {$/;"	f	typeref:typename:void
+sd	py/deriv.py	/^		sd = lambda h:f(x+h)-f(x-h)$/;"	f	function:eval_stencil	file:
+separate	py/pade.py	/^def separate(rep:Pade):$/;"	f
+setupCommands	.vscode/launch.json	/^            "setupCommands": [$/;"	a	object:configurations.0
+setupCommands	.vscode/launch.json	/^            "setupCommands": [$/;"	a	object:configurations.2
+setupCommands	.vscode/launch.json	/^            "setupCommands": [$/;"	a	object:configurations.3
+sevenpt	py/deriv.py	/^def sevenpt(f,x,h):$/;"	f
+sevenpt_2	py/deriv.py	/^def sevenpt_2(f,x,h):$/;"	f
+sevenpt_3	py/deriv.py	/^def sevenpt_3(f,x,h):$/;"	f
+shift	src/sara.c	/^void shift(prec_t * arr,int num_ele) {$/;"	f	typeref:typename:void
+shift_c	src/sara.c	/^void shift_c(prec_c_t * arr,int num_ele) {$/;"	f	typeref:typename:void
+sign	py/poly.py	/^def sign(a):$/;"	f
+sin	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::sin {z1} {$/;"	p	namespace:::math::complexnumbers
+sinh	py/func_test.py	/^def sinh(x:float,nt:int):$/;"	f
+solv	py/sara.py	/^	solv=Solver(p)$/;"	v
+solve_system	py/pade.py	/^def solve_system(p:Poly,M:int,N:int) -> Pade:$/;"	f	typeref:typename:Pade
+solver_free	src/sara.c	/^void solver_free(struct Solver_t * self) {$/;"	f	typeref:typename:void
+solver_init	src/sara.c	/^struct Solver_t * solver_init(unsigned int order,struct Pade_t * eq,unsigned int mode) {$/;"	f	typeref:struct:Solver_t *
+solver_reset_time	src/sara.c	/^void solver_reset_time(struct Solver_t * self) {$/;"	f	typeref:typename:void
+solvers	src/sara.c	/^struct Solver_t solvers[10];$/;"	v	typeref:struct:Solver_t[10]
+sqrt	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::sqrt {z1} {$/;"	p	namespace:::math::complexnumbers
+sstart	src/saber.c	/^#define sstart /;"	d	file:
+start	py/ddiff.py	/^	start=int(2e6)$/;"	v
+start	py/main.py	/^	start=int(2e6)$/;"	v
+sten_1	src/deriv.c	/^prec_c_t sten_1(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+sten_2	src/deriv.c	/^prec_c_t sten_2(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+sten_3	src/deriv.c	/^prec_c_t sten_3(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+sten_4	src/deriv.c	/^prec_c_t sten_4(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+sten_5	src/deriv.c	/^prec_c_t sten_5(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+sten_6	src/deriv.c	/^prec_c_t sten_6(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+sten_7	src/deriv.c	/^prec_c_t sten_7(prec_c_t (*fn)(prec_t),prec_t x,prec_t h) {$/;"	f	typeref:typename:prec_c_t
+stencils	py/deriv.py	/^stencils = {$/;"	v
+step	py/ddiff.py	/^	step=20$/;"	v
+step	py/main.py	/^	step=100$/;"	v
+step	py/sara.py	/^def step(solv:Solver,t:float,v:float):$/;"	f
+step	src/sara.c	/^prec_t step(struct Solver_t * SOLV, prec_t inpt, prec_t curr_t) {$/;"	f	typeref:typename:prec_t
+step_resistance	src/sara.c	/^void step_resistance(struct Solver_t * SOLV, prec_t inpt, prec_t curr_t) {$/;"	f	typeref:typename:void
+stopAtEntry	.vscode/launch.json	/^            "stopAtEntry": false,$/;"	b	object:configurations.0
+stopAtEntry	.vscode/launch.json	/^            "stopAtEntry": false,$/;"	b	object:configurations.1
+stopAtEntry	.vscode/launch.json	/^            "stopAtEntry": false,$/;"	b	object:configurations.3
+straight_eval	py/pade.py	/^def straight_eval(aa:list[float],x:float) -> float:$/;"	f	typeref:typename:float
+sumup	py/pascal_test.py	/^def sumup(row):$/;"	f
+synth_div	py/poly.py	/^def synth_div(p:Poly, z:float):$/;"	f
+sz_db	py/print_solver.py	/^sz_db=8$/;"	v
+sz_db	py/read_obj.py	/^sz_db=8$/;"	v
+sz_i	py/print_solver.py	/^sz_i=4$/;"	v
+sz_i	py/read_obj.py	/^sz_i=4$/;"	v
+t	src/saber.c	/^#define t /;"	d	file:
+take_derivatives	src/deriv.c	/^prec_c_t * take_derivatives(prec_c_t (*fn)(prec_t), prec_t x, prec_t h) {$/;"	f	typeref:typename:prec_c_t *
+take_derivs	py/deriv.py	/^def take_derivs(l:Callable,x0:float,num:int,h:float):$/;"	f
+tan	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::tan {z1} {$/;"	p	namespace:::math::complexnumbers
+taskDetail	.vscode/launch.json	/^            "taskDetail": "Task generated by Debugger.",$/;"	s	object:configurations.3
+taskStatus	.vscode/launch.json	/^            "taskStatus": "Configured Task",$/;"	s	object:configurations.3
+tasks	.vscode/tasks.json	/^    "tasks": [$/;"	a
+terms	include/poly.h	/^	prec_c_t * terms; \/* The terms are in highest-order to lowest-order*\/$/;"	m	struct:Polynomial_t	typeref:typename:prec_c_t *
+test_ddiff	src/ddiff.c	/^int test_ddiff() {$/;"	f	typeref:typename:int
+test_f	py/pade.py	/^	test_f = [1e3,1e4,1e5,1e6,1e7,1e8,1e9,1e10]$/;"	v
+test_fit	py/main.py	/^def test_fit(exp:Callable,approx:Callable, xs:np.ndarray):$/;"	f
+test_sep	py/sara.py	/^def test_sep():$/;"	f
+test_xs	py/main.py	/^	test_xs = np.logspace(3,8,1000)$/;"	v
+text	.vscode/launch.json	/^                    "text": "-enable-pretty-printing",$/;"	s	object:configurations.0.setupCommands.0
+text	.vscode/launch.json	/^                    "text": "-enable-pretty-printing",$/;"	s	object:configurations.2.setupCommands.0
+text	.vscode/launch.json	/^                    "text": "-enable-pretty-printing",$/;"	s	object:configurations.3.setupCommands.0
+text	.vscode/launch.json	/^                    "text": "-gdb-set disassembly-flavor intel",$/;"	s	object:configurations.0.setupCommands.1
+text	.vscode/launch.json	/^                    "text": "-gdb-set disassembly-flavor intel",$/;"	s	object:configurations.2.setupCommands.1
+text	.vscode/launch.json	/^                    "text": "-gdb-set disassembly-flavor intel",$/;"	s	object:configurations.3.setupCommands.1
+threept	py/deriv.py	/^def threept(f,x,h):$/;"	f
+threept_2	py/deriv.py	/^def threept_2(f,x,h):$/;"	f
+time_domain	py/pade.py	/^def time_domain(rep:Pade):$/;"	f
+to_latex	py/pade.py	/^	def to_latex(self):$/;"	m	class:Pade
+to_si	src/si_conv.c	/^char * to_si(double in) {$/;"	f	typeref:typename:char *
+tostring	tcl/qcomplex.tcl	/^proc ::math::complexnumbers::tostring {z1} {$/;"	p	namespace:::math::complexnumbers
+tp	include/poly.h	/^	enum values_type_sel tp;$/;"	m	struct:Polynomial_t	typeref:enum:values_type_sel
+true_vals	py/func_test.py	/^	true_vals = []$/;"	v
+tstep	py/sara.py	/^	tstep=20\/freq$/;"	v
+tt	include/sara.h	/^	prec_t * tt; \/* Past time deltas *\/$/;"	m	struct:Solver_t	typeref:typename:prec_t *
+twopt	py/pade.py	/^def twopt(rep,start):$/;"	f
+type	.vscode/launch.json	/^            "type": "cppdbg",$/;"	s	object:configurations.0
+type	.vscode/launch.json	/^            "type": "cppdbg",$/;"	s	object:configurations.2
+type	.vscode/launch.json	/^            "type": "cppdbg",$/;"	s	object:configurations.3
+type	.vscode/launch.json	/^            "type": "cppvsdbg",$/;"	s	object:configurations.1
+type	.vscode/tasks.json	/^            "type": "cppbuild",$/;"	s	object:tasks.0
+units	src/si_conv.c	/^char units[]="qryzafpnum KMGTPEZYRQ";$/;"	v	typeref:typename:char[]
+unroll	py/pade.py	/^def unroll(aa:list[float],x:float):$/;"	f
+update	py/sara.py	/^	def update(self,t,x):$/;"	m	class:Solver
+vals	include/pade.h	/^	enum values_type_sel vals; \/* a selector flag to say what format this is in - normal fractions/;"	m	struct:Pade_t	typeref:enum:values_type_sel
+values_type_sel	include/poly.h	/^enum values_type_sel { Roots, Vals};$/;"	g
+vec_iter	src/linear.c	/^void vec_iter(prec_c_t * vec, int m) {$/;"	f	typeref:typename:void
+vec_print	src/linear.c	/^void vec_print(prec_c_t * vec, int m) {$/;"	f	typeref:typename:void
+version	.vscode/launch.json	/^    "version": "0.2.0",$/;"	s
+version	.vscode/tasks.json	/^    "version": "2.0.0"$/;"	s
+vl	src/saber.c	/^#define vl /;"	d	file:
+win	py/func_test.py	/^	win = pg.GraphicsLayoutWidget(show=True)$/;"	v
+write_poly	src/csv.c	/^void write_poly(char* fname,struct Polynomial_t * p) {$/;"	f	typeref:typename:void
+write_solver	src/sara.c	/^void write_solver(struct Solver_t * s,char* fname) {$/;"	f	typeref:typename:void
+write_solver	src/structio.c	/^void write_solver(struct Solver_t * s,char* fname) {$/;"	f	typeref:typename:void
+x0	py/deriv.py	/^	x0=1e8$/;"	v
+x1	py/deriv.py	/^	x1=2e5$/;"	v
+xs	py/ddiff.py	/^	xs=list(range(start,start+(ne*step),step))$/;"	v
+xs	py/func_test.py	/^	xs = linspace(-10,10,50)$/;"	v
+xs	py/main.py	/^	xs=list(range(start,start+(ne*step),step))$/;"	v
+xs	py/quad.py	/^	xs=np.arange(0,40,1e-2)$/;"	v
+xx	include/sara.h	/^	prec_t * xx; \/* previous input states *\/$/;"	m	struct:Solver_t	typeref:typename:prec_t *
+y	py/quad.py	/^		y=p(x)$/;"	v
+yp	py/quad.py	/^		yp=dp(x)$/;"	v
+ys	py/ddiff.py	/^	ys=tuple(map(L,xs))$/;"	v
+ys	py/main.py	/^	ys=tuple(map(L1,xs))$/;"	v
+yy	include/sara.h	/^	prec_c_t * yy; \/* previous output states *\/$/;"	m	struct:Solver_t	typeref:typename:prec_c_t *
+zeta	py/sara.py	/^def zeta(si,delta_n):$/;"	f
+zeta	src/sara.c	/^prec_c_t zeta(prec_c_t i, prec_c_t n) {$/;"	f	typeref:typename:prec_c_t
